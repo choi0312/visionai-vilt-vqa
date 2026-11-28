@@ -1,0 +1,24 @@
+{
+  "paired_examples": {
+    "pair_ids": [
+      0,
+      34
+    ],
+    "rule": "Post-hoc explanation: first original-both-full/gray-not-both-full pair; first number pair with same original answer and not both full score. Selected to show success and failure, not a representative random subsample."
+  },
+  "question_variation": {
+    "image_id": 9800,
+    "question_ids": [
+      9800017,
+      9800001,
+      9800002
+    ],
+    "rule": "First selected image; base paired question plus first two remaining official questions, prioritizing different answer type, then question ID; chosen before inference; probe extras excluded from quantitative metrics."
+  },
+  "figure_image_ids": [
+    9800,
+    139094,
+    196853,
+    514083
+  ]
+}

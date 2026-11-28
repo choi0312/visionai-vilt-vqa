@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "independent_vqa_score_percent": {
+    "original": 82.58333333333333,
+    "gray": 49.25
+  },
+  "checks": [
+    "120 unique images in 60 nonoverlapping complementary pairs",
+    "20 pairs per answer type",
+    "122 original/gray predictions reconstructed from full 3129-class logits",
+    "sigmoid is a separate-label score, not a softmax probability",
+    "10-reference soft VQA score via independent closed form",
+    "40 questions per answer type",
+    "pair answer-change and both-full-score counts",
+    "2 probe extras excluded"
+  ],
+  "sha256": {
+    "logits.npz": "fc44da544ebf4a654d4a3d551a8fa2d8e141dd364324cc6fdac213b12dffbad8",
+    "predictions.json": "53b4cb67f1f3dd0b737f6b66f914d1b173ccff22f311a214b9f1b3f0a4c1feb2",
+    "normalized_evidence.json": "705e9b9b0ee82c8ca1b9e227ffaa76a4c1b0be9f3324a484056c77f4e3b5b525",
+    "metrics.json": "abb08a48b66343ed329baf89ef87a0206dce21d7d093b59ebf1b020776bc28d4"
+  }
+}

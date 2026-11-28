@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  },
+  "scope": "Figures rendered locally from downloaded Colab prediction outputs; no additional model inference."
+}

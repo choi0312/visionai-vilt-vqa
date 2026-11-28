@@ -1,0 +1,3846 @@
+{
+  "original": {
+    "9800017": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "196853008": {
+      "references": [
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 7
+    },
+    "279388001": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "491481012": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "549242001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "579822001": {
+      "references": [
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 6
+    },
+    "301376010": {
+      "references": [
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 8
+    },
+    "572604003": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "386204012": {
+      "references": [
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 4
+    },
+    "547421000": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "323370001": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "mo",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "530259001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "103496001": {
+      "references": [
+        "cake",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "217397008": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "96110000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "518889015": {
+      "references": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "118906000": {
+      "references": [
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "493563003": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "341424001": {
+      "references": [
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "392915002": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 4
+    },
+    "231991004": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "341469020": {
+      "references": [
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 8
+    },
+    "377361003": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "502752001": {
+      "references": [
+        "yes",
+        "yes",
+        "obits",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 4
+    },
+    "239395001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "360735010": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "249969000": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "547493001": {
+      "references": [
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 7
+    },
+    "494808002": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "533721001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "56983018": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "503569000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "195098003": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "557562004": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "12887002": {
+      "references": [
+        "no",
+        "no",
+        "background",
+        "yes",
+        "yes",
+        "yes",
+        "partly",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 5
+    },
+    "540642001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "277025000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 4
+    },
+    "545289008": {
+      "references": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "0",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 8
+    },
+    "10766002": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "413552014": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "183379001": {
+      "references": [
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "184789005": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "413446000": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "425074007": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "313130002": {
+      "references": [
+        "2",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 5
+    },
+    "527603009": {
+      "references": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "prediction": "0",
+      "matches": 10
+    },
+    "45195002": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "527578001": {
+      "references": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "prediction": "4",
+      "matches": 0
+    },
+    "571059003": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "577880020": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "474028007": {
+      "references": [
+        "13",
+        "12",
+        "several",
+        "14",
+        "12",
+        "15",
+        "12",
+        "15",
+        "12",
+        "10"
+      ],
+      "prediction": "15",
+      "matches": 2
+    },
+    "479866000": {
+      "references": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "prediction": "5",
+      "matches": 10
+    },
+    "164389000": {
+      "references": [
+        "10",
+        "10",
+        "14",
+        "12",
+        "9",
+        "11",
+        "10",
+        "9",
+        "12",
+        "10"
+      ],
+      "prediction": "20",
+      "matches": 0
+    },
+    "251250006": {
+      "references": [
+        "3",
+        "3",
+        "0",
+        "5",
+        "3",
+        "3",
+        "3",
+        "0",
+        "2",
+        "20"
+      ],
+      "prediction": "0",
+      "matches": 2
+    },
+    "187722001": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "391620011": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "111448000": {
+      "references": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "prediction": "3",
+      "matches": 0
+    },
+    "331959001": {
+      "references": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prediction": "7",
+      "matches": 0
+    },
+    "344488003": {
+      "references": [
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 9
+    },
+    "436273000": {
+      "references": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "3",
+        "4",
+        "5",
+        "5",
+        "4"
+      ],
+      "prediction": "4",
+      "matches": 7
+    },
+    "181643001": {
+      "references": [
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 9
+    },
+    "518030001": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "239355001": {
+      "references": [
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "355370005": {
+      "references": [
+        "0",
+        "0",
+        "there is no number",
+        "11",
+        "5007",
+        "0",
+        "34",
+        "no number",
+        "air canada",
+        "don't see 1"
+      ],
+      "prediction": "0",
+      "matches": 3
+    },
+    "283216002": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "444294005": {
+      "references": [
+        "9",
+        "9",
+        "many",
+        "8",
+        "9",
+        "8",
+        "9",
+        "9",
+        "9",
+        "9"
+      ],
+      "prediction": "11",
+      "matches": 0
+    },
+    "279203001": {
+      "references": [
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1",
+        "1",
+        "0",
+        "2",
+        "0"
+      ],
+      "prediction": "1",
+      "matches": 4
+    },
+    "375902005": {
+      "references": [
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "139094000": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 6
+    },
+    "514083000": {
+      "references": [
+        "1",
+        "5",
+        "1",
+        "5",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "107306000": {
+      "references": [
+        "30",
+        "30",
+        "2",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "10"
+      ],
+      "prediction": "4",
+      "matches": 0
+    },
+    "535604008": {
+      "references": [
+        "3",
+        "2",
+        "0",
+        "2",
+        "2",
+        "2",
+        "2",
+        "5",
+        "2",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 6
+    },
+    "199610000": {
+      "references": [
+        "6",
+        "5",
+        "4",
+        "6",
+        "5",
+        "5",
+        "5",
+        "5",
+        "6",
+        "5"
+      ],
+      "prediction": "8",
+      "matches": 0
+    },
+    "512545001": {
+      "references": [
+        "0",
+        "many",
+        "many",
+        "0",
+        "35",
+        "18",
+        "0",
+        "60",
+        "20",
+        "0"
+      ],
+      "prediction": "0",
+      "matches": 4
+    },
+    "69944001": {
+      "references": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "4",
+        "2",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prediction": "3",
+      "matches": 1
+    },
+    "444236000": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 9
+    },
+    "122354005": {
+      "references": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "3",
+        "3",
+        "4",
+        "3",
+        "3"
+      ],
+      "prediction": "3",
+      "matches": 8
+    },
+    "326627010": {
+      "references": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "4",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "prediction": "4",
+      "matches": 1
+    },
+    "127136000": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "147653004": {
+      "references": [
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      "prediction": "3",
+      "matches": 8
+    },
+    "173208001": {
+      "references": [
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon"
+      ],
+      "prediction": "spoon",
+      "matches": 10
+    },
+    "250614000": {
+      "references": [
+        "plate",
+        "fork and knife",
+        "fork knife",
+        "knife and fork",
+        "fork and knife",
+        "knife and fork",
+        "fork and knife",
+        "fork and knife",
+        "knife",
+        "knife"
+      ],
+      "prediction": "fork and knife",
+      "matches": 4
+    },
+    "329318011": {
+      "references": [
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding"
+      ],
+      "prediction": "skateboarding",
+      "matches": 10
+    },
+    "331844003": {
+      "references": [
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball"
+      ],
+      "prediction": "baseball",
+      "matches": 10
+    },
+    "401024002": {
+      "references": [
+        "cur it",
+        "cut",
+        "snip it",
+        "cut",
+        "cut it",
+        "cutting",
+        "cut",
+        "cut",
+        "cut",
+        "cut it"
+      ],
+      "prediction": "cut",
+      "matches": 5
+    },
+    "418275002": {
+      "references": [
+        "sleep",
+        "nothing",
+        "nothing",
+        "put it on cat",
+        "rest",
+        "nothing",
+        "lay on it",
+        "sleep",
+        "leave it down",
+        "avoid laying on it"
+      ],
+      "prediction": "sleep",
+      "matches": 2
+    },
+    "165012001": {
+      "references": [
+        "jeans and top",
+        "long sleeve shirt and jeans",
+        "shirt and jeans",
+        "jeans",
+        "shirt and jeans",
+        "jeans",
+        "purple shirt",
+        "purple shirt",
+        "shirt and jeans",
+        "jeans and tee shirt"
+      ],
+      "prediction": "jeans",
+      "matches": 2
+    },
+    "441511011": {
+      "references": [
+        "skirt",
+        "bonnet",
+        "dress",
+        "bonnet and dress",
+        "dress and hat",
+        "dress",
+        "dress",
+        "dress",
+        "t shirt",
+        "dress"
+      ],
+      "prediction": "dress",
+      "matches": 5
+    },
+    "286523007": {
+      "references": [
+        "so he can listen to call better",
+        "itches",
+        "noisy area",
+        "it's noisy",
+        "to block out background noise",
+        "noisy",
+        "to block other sound",
+        "he can't hear phone",
+        "itch",
+        "to hear his phone better"
+      ],
+      "prediction": "talking on phone",
+      "matches": 0
+    },
+    "303667005": {
+      "references": [
+        "it's loud",
+        "phone",
+        "talking on phone",
+        "itchy",
+        "on phone",
+        "talking on phone",
+        "holding cell phone",
+        "using phone",
+        "phone",
+        "to scratch itch"
+      ],
+      "prediction": "on phone",
+      "matches": 1
+    },
+    "456991002": {
+      "references": [
+        "long sleeve",
+        "long sleeved",
+        "sweater",
+        "long sleeve",
+        "sweatshirt",
+        "sweater",
+        "long sleeve",
+        "long sleeved",
+        "long sleeve",
+        "long sleeved"
+      ],
+      "prediction": "sweater",
+      "matches": 2
+    },
+    "565941027": {
+      "references": [
+        "crewneck",
+        "t shirt",
+        "t shirt",
+        "white",
+        "gray shirt",
+        "t shirt",
+        "t shirt",
+        "t shirt",
+        "tee shirt",
+        "polo"
+      ],
+      "prediction": "t shirt",
+      "matches": 5
+    },
+    "213881001": {
+      "references": [
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board"
+      ],
+      "prediction": "cutting board",
+      "matches": 10
+    },
+    "570465015": {
+      "references": [
+        "plates",
+        "plate",
+        "plate",
+        "white plate",
+        "plate",
+        "plates",
+        "plates",
+        "plate",
+        "plates",
+        "plate"
+      ],
+      "prediction": "plate",
+      "matches": 5
+    },
+    "177889006": {
+      "references": [
+        "smiling",
+        "serious",
+        "unanswerable",
+        "anxious",
+        "smile",
+        "happy",
+        "blank",
+        "smile",
+        "0",
+        "fear"
+      ],
+      "prediction": "smile",
+      "matches": 2
+    },
+    "383533001": {
+      "references": [
+        "smiling",
+        "laughing",
+        "happy",
+        "joy",
+        "smile",
+        "joy",
+        "smile",
+        "happy",
+        "joy",
+        "happy"
+      ],
+      "prediction": "smile",
+      "matches": 2
+    },
+    "359843018": {
+      "references": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "prediction": "red",
+      "matches": 10
+    },
+    "581262002": {
+      "references": [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow and gray",
+        "yellow",
+        "yellow"
+      ],
+      "prediction": "yellow",
+      "matches": 9
+    },
+    "134856012": {
+      "references": [
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horses",
+        "horse",
+        "horse"
+      ],
+      "prediction": "horse",
+      "matches": 9
+    },
+    "294875002": {
+      "references": [
+        "birds",
+        "bird",
+        "seagull",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "seagull"
+      ],
+      "prediction": "bird",
+      "matches": 7
+    },
+    "412151003": {
+      "references": [
+        "bike",
+        "bicycle",
+        "bike",
+        "bicycle",
+        "bike",
+        "bike",
+        "bicycle",
+        "bike",
+        "bicycle",
+        "bike"
+      ],
+      "prediction": "bike",
+      "matches": 6
+    },
+    "522232000": {
+      "references": [
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle"
+      ],
+      "prediction": "motorcycle",
+      "matches": 10
+    },
+    "248631006": {
+      "references": [
+        "sony",
+        "sony",
+        "pc",
+        "acer",
+        "sony",
+        "sony",
+        "sony",
+        "sony",
+        "windows",
+        "sony"
+      ],
+      "prediction": "dell",
+      "matches": 0
+    },
+    "549797001": {
+      "references": [
+        "apple",
+        "mac",
+        "apple",
+        "apple",
+        "apple",
+        "apple",
+        "apple",
+        "mac",
+        "apple",
+        "mac"
+      ],
+      "prediction": "apple",
+      "matches": 7
+    },
+    "15968017": {
+      "references": [
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black"
+      ],
+      "prediction": "black",
+      "matches": 10
+    },
+    "170955001": {
+      "references": [
+        "white",
+        "white",
+        "white",
+        "white",
+        "black",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white"
+      ],
+      "prediction": "white",
+      "matches": 9
+    },
+    "84258000": {
+      "references": [
+        "pen",
+        "earring",
+        "earring",
+        "earring",
+        "earring",
+        "diamond stud",
+        "earring",
+        "earring",
+        "earring",
+        "earring"
+      ],
+      "prediction": "earring",
+      "matches": 8
+    },
+    "578878008": {
+      "references": [
+        "nothing",
+        "nothing",
+        "hair",
+        "nothing",
+        "nothing",
+        "nothing",
+        "wax",
+        "nothing",
+        "nothing",
+        "nothing"
+      ],
+      "prediction": "nothing",
+      "matches": 8
+    },
+    "26201018": {
+      "references": [
+        "sitting",
+        "sitting",
+        "people",
+        "eating",
+        "eating",
+        "stores",
+        "cafe",
+        "sitting",
+        "sitting",
+        "eating"
+      ],
+      "prediction": "eating",
+      "matches": 3
+    },
+    "253964002": {
+      "references": [
+        "to sit and eat",
+        "to eat outside",
+        "eating",
+        "eating",
+        "patio",
+        "patrons",
+        "eating",
+        "eating",
+        "dining",
+        "dining"
+      ],
+      "prediction": "eating",
+      "matches": 4
+    },
+    "192247001": {
+      "references": [
+        "spring",
+        "summer",
+        "summer",
+        "spring",
+        "2008",
+        "fall",
+        "spring",
+        "fall",
+        "summer",
+        "fall"
+      ],
+      "prediction": "spring",
+      "matches": 3
+    },
+    "500663002": {
+      "references": [
+        "spring",
+        "summer",
+        "fall",
+        "afternoon",
+        "spring",
+        "fall",
+        "autumn",
+        "fall",
+        "winter",
+        "fall"
+      ],
+      "prediction": "fall",
+      "matches": 4
+    },
+    "239171002": {
+      "references": [
+        "british airways",
+        "british airways",
+        "british airways",
+        "british airways",
+        "nothing",
+        "british airways",
+        "british airways",
+        "cathay pacific and british airways",
+        "british airways",
+        "british airways"
+      ],
+      "prediction": "air france",
+      "matches": 0
+    },
+    "244487000": {
+      "references": [
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "jal",
+        "ana",
+        "ana"
+      ],
+      "prediction": "ana",
+      "matches": 9
+    },
+    "153834000": {
+      "references": [
+        "trimmed",
+        "good",
+        "good",
+        "good",
+        "uncut",
+        "fresh",
+        "green",
+        "green",
+        "healthy",
+        "lush"
+      ],
+      "prediction": "good",
+      "matches": 3
+    },
+    "451356001": {
+      "references": [
+        "spotty",
+        "dry",
+        "dry",
+        "healthy",
+        "dry",
+        "dying",
+        "scrungy",
+        "patchy",
+        "dead",
+        "dry"
+      ],
+      "prediction": "dry",
+      "matches": 4
+    },
+    "3947011": {
+      "references": [
+        "on field",
+        "shining on grass",
+        "sky",
+        "sky",
+        "to right",
+        "sky",
+        "shining onto ground",
+        "sky",
+        "yes",
+        "sky"
+      ],
+      "prediction": "sky",
+      "matches": 5
+    },
+    "389699033": {
+      "references": [
+        "behind clouds",
+        "behind photographer",
+        "behind clouds",
+        "nowhere",
+        "top left",
+        "behind clouds",
+        "behind clouds",
+        "behind clouds",
+        "sky",
+        "outside"
+      ],
+      "prediction": "behind clouds",
+      "matches": 5
+    },
+    "410456003": {
+      "references": [
+        "black",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white"
+      ],
+      "prediction": "white",
+      "matches": 9
+    },
+    "521259000": {
+      "references": [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "orange",
+        "yellow",
+        "yellow",
+        "yellow"
+      ],
+      "prediction": "yellow",
+      "matches": 9
+    }
+  },
+  "gray": {
+    "9800017": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "196853008": {
+      "references": [
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 3
+    },
+    "279388001": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "491481012": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 0
+    },
+    "549242001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "579822001": {
+      "references": [
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 4
+    },
+    "301376010": {
+      "references": [
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 2
+    },
+    "572604003": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 8
+    },
+    "386204012": {
+      "references": [
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 4
+    },
+    "547421000": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "323370001": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "mo",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 9
+    },
+    "530259001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 0
+    },
+    "103496001": {
+      "references": [
+        "cake",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "217397008": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 1
+    },
+    "96110000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "518889015": {
+      "references": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 1
+    },
+    "118906000": {
+      "references": [
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 8
+    },
+    "493563003": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 0
+    },
+    "341424001": {
+      "references": [
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 9
+    },
+    "392915002": {
+      "references": [
+        "no",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 4
+    },
+    "231991004": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "341469020": {
+      "references": [
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "377361003": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 1
+    },
+    "502752001": {
+      "references": [
+        "yes",
+        "yes",
+        "obits",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 5
+    },
+    "239395001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 0
+    },
+    "360735010": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "249969000": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "547493001": {
+      "references": [
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "no",
+      "matches": 3
+    },
+    "494808002": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 10
+    },
+    "533721001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 2
+    },
+    "56983018": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 0
+    },
+    "503569000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 8
+    },
+    "195098003": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "557562004": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 0
+    },
+    "12887002": {
+      "references": [
+        "no",
+        "no",
+        "background",
+        "yes",
+        "yes",
+        "yes",
+        "partly",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 3
+    },
+    "540642001": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "277025000": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 4
+    },
+    "545289008": {
+      "references": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "0",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "no",
+      "matches": 8
+    },
+    "10766002": {
+      "references": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "prediction": "yes",
+      "matches": 0
+    },
+    "413552014": {
+      "references": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "prediction": "yes",
+      "matches": 10
+    },
+    "183379001": {
+      "references": [
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "prediction": "1",
+      "matches": 0
+    },
+    "184789005": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 10
+    },
+    "413446000": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "425074007": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "313130002": {
+      "references": [
+        "2",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 5
+    },
+    "527603009": {
+      "references": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "45195002": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "527578001": {
+      "references": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "571059003": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "577880020": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "474028007": {
+      "references": [
+        "13",
+        "12",
+        "several",
+        "14",
+        "12",
+        "15",
+        "12",
+        "15",
+        "12",
+        "10"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "479866000": {
+      "references": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "164389000": {
+      "references": [
+        "10",
+        "10",
+        "14",
+        "12",
+        "9",
+        "11",
+        "10",
+        "9",
+        "12",
+        "10"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "251250006": {
+      "references": [
+        "3",
+        "3",
+        "0",
+        "5",
+        "3",
+        "3",
+        "3",
+        "0",
+        "2",
+        "20"
+      ],
+      "prediction": "2",
+      "matches": 1
+    },
+    "187722001": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "391620011": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "111448000": {
+      "references": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "331959001": {
+      "references": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "344488003": {
+      "references": [
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 1
+    },
+    "436273000": {
+      "references": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "3",
+        "4",
+        "5",
+        "5",
+        "4"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "181643001": {
+      "references": [
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 9
+    },
+    "518030001": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "239355001": {
+      "references": [
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257",
+        "1257"
+      ],
+      "prediction": "0",
+      "matches": 0
+    },
+    "355370005": {
+      "references": [
+        "0",
+        "0",
+        "there is no number",
+        "11",
+        "5007",
+        "0",
+        "34",
+        "no number",
+        "air canada",
+        "don't see 1"
+      ],
+      "prediction": "0",
+      "matches": 3
+    },
+    "283216002": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 10
+    },
+    "444294005": {
+      "references": [
+        "9",
+        "9",
+        "many",
+        "8",
+        "9",
+        "8",
+        "9",
+        "9",
+        "9",
+        "9"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "279203001": {
+      "references": [
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1",
+        "1",
+        "0",
+        "2",
+        "0"
+      ],
+      "prediction": "2",
+      "matches": 4
+    },
+    "375902005": {
+      "references": [
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "139094000": {
+      "references": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2"
+      ],
+      "prediction": "2",
+      "matches": 6
+    },
+    "514083000": {
+      "references": [
+        "1",
+        "5",
+        "1",
+        "5",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "107306000": {
+      "references": [
+        "30",
+        "30",
+        "2",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "10"
+      ],
+      "prediction": "2",
+      "matches": 1
+    },
+    "535604008": {
+      "references": [
+        "3",
+        "2",
+        "0",
+        "2",
+        "2",
+        "2",
+        "2",
+        "5",
+        "2",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 6
+    },
+    "199610000": {
+      "references": [
+        "6",
+        "5",
+        "4",
+        "6",
+        "5",
+        "5",
+        "5",
+        "5",
+        "6",
+        "5"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "512545001": {
+      "references": [
+        "0",
+        "many",
+        "many",
+        "0",
+        "35",
+        "18",
+        "0",
+        "60",
+        "20",
+        "0"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "69944001": {
+      "references": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "4",
+        "2",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prediction": "1",
+      "matches": 0
+    },
+    "444236000": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "1",
+      "matches": 9
+    },
+    "122354005": {
+      "references": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "3",
+        "3",
+        "4",
+        "3",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 1
+    },
+    "326627010": {
+      "references": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "4",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "127136000": {
+      "references": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prediction": "2",
+      "matches": 0
+    },
+    "147653004": {
+      "references": [
+        "3",
+        "3",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      "prediction": "2",
+      "matches": 1
+    },
+    "173208001": {
+      "references": [
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon",
+        "spoon"
+      ],
+      "prediction": "fork",
+      "matches": 0
+    },
+    "250614000": {
+      "references": [
+        "plate",
+        "fork and knife",
+        "fork knife",
+        "knife and fork",
+        "fork and knife",
+        "knife and fork",
+        "fork and knife",
+        "fork and knife",
+        "knife",
+        "knife"
+      ],
+      "prediction": "fork",
+      "matches": 0
+    },
+    "329318011": {
+      "references": [
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding",
+        "skateboarding"
+      ],
+      "prediction": "baseball",
+      "matches": 0
+    },
+    "331844003": {
+      "references": [
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball",
+        "baseball"
+      ],
+      "prediction": "baseball",
+      "matches": 10
+    },
+    "401024002": {
+      "references": [
+        "cur it",
+        "cut",
+        "snip it",
+        "cut",
+        "cut it",
+        "cutting",
+        "cut",
+        "cut",
+        "cut",
+        "cut it"
+      ],
+      "prediction": "cut",
+      "matches": 5
+    },
+    "418275002": {
+      "references": [
+        "sleep",
+        "nothing",
+        "nothing",
+        "put it on cat",
+        "rest",
+        "nothing",
+        "lay on it",
+        "sleep",
+        "leave it down",
+        "avoid laying on it"
+      ],
+      "prediction": "cut",
+      "matches": 0
+    },
+    "165012001": {
+      "references": [
+        "jeans and top",
+        "long sleeve shirt and jeans",
+        "shirt and jeans",
+        "jeans",
+        "shirt and jeans",
+        "jeans",
+        "purple shirt",
+        "purple shirt",
+        "shirt and jeans",
+        "jeans and tee shirt"
+      ],
+      "prediction": "dress",
+      "matches": 0
+    },
+    "441511011": {
+      "references": [
+        "skirt",
+        "bonnet",
+        "dress",
+        "bonnet and dress",
+        "dress and hat",
+        "dress",
+        "dress",
+        "dress",
+        "t shirt",
+        "dress"
+      ],
+      "prediction": "dress",
+      "matches": 5
+    },
+    "286523007": {
+      "references": [
+        "so he can listen to call better",
+        "itches",
+        "noisy area",
+        "it's noisy",
+        "to block out background noise",
+        "noisy",
+        "to block other sound",
+        "he can't hear phone",
+        "itch",
+        "to hear his phone better"
+      ],
+      "prediction": "on phone",
+      "matches": 0
+    },
+    "303667005": {
+      "references": [
+        "it's loud",
+        "phone",
+        "talking on phone",
+        "itchy",
+        "on phone",
+        "talking on phone",
+        "holding cell phone",
+        "using phone",
+        "phone",
+        "to scratch itch"
+      ],
+      "prediction": "on phone",
+      "matches": 1
+    },
+    "456991002": {
+      "references": [
+        "long sleeve",
+        "long sleeved",
+        "sweater",
+        "long sleeve",
+        "sweatshirt",
+        "sweater",
+        "long sleeve",
+        "long sleeved",
+        "long sleeve",
+        "long sleeved"
+      ],
+      "prediction": "t shirt",
+      "matches": 0
+    },
+    "565941027": {
+      "references": [
+        "crewneck",
+        "t shirt",
+        "t shirt",
+        "white",
+        "gray shirt",
+        "t shirt",
+        "t shirt",
+        "t shirt",
+        "tee shirt",
+        "polo"
+      ],
+      "prediction": "t shirt",
+      "matches": 5
+    },
+    "213881001": {
+      "references": [
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board",
+        "cutting board"
+      ],
+      "prediction": "plate",
+      "matches": 0
+    },
+    "570465015": {
+      "references": [
+        "plates",
+        "plate",
+        "plate",
+        "white plate",
+        "plate",
+        "plates",
+        "plates",
+        "plate",
+        "plates",
+        "plate"
+      ],
+      "prediction": "plate",
+      "matches": 5
+    },
+    "177889006": {
+      "references": [
+        "smiling",
+        "serious",
+        "unanswerable",
+        "anxious",
+        "smile",
+        "happy",
+        "blank",
+        "smile",
+        "0",
+        "fear"
+      ],
+      "prediction": "smile",
+      "matches": 2
+    },
+    "383533001": {
+      "references": [
+        "smiling",
+        "laughing",
+        "happy",
+        "joy",
+        "smile",
+        "joy",
+        "smile",
+        "happy",
+        "joy",
+        "happy"
+      ],
+      "prediction": "smile",
+      "matches": 2
+    },
+    "359843018": {
+      "references": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "prediction": "red",
+      "matches": 10
+    },
+    "581262002": {
+      "references": [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow and gray",
+        "yellow",
+        "yellow"
+      ],
+      "prediction": "red",
+      "matches": 0
+    },
+    "134856012": {
+      "references": [
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horse",
+        "horses",
+        "horse",
+        "horse"
+      ],
+      "prediction": "cow",
+      "matches": 0
+    },
+    "294875002": {
+      "references": [
+        "birds",
+        "bird",
+        "seagull",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "bird",
+        "seagull"
+      ],
+      "prediction": "cow",
+      "matches": 0
+    },
+    "412151003": {
+      "references": [
+        "bike",
+        "bicycle",
+        "bike",
+        "bicycle",
+        "bike",
+        "bike",
+        "bicycle",
+        "bike",
+        "bicycle",
+        "bike"
+      ],
+      "prediction": "laptop",
+      "matches": 0
+    },
+    "522232000": {
+      "references": [
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle",
+        "motorcycle"
+      ],
+      "prediction": "laptop",
+      "matches": 0
+    },
+    "248631006": {
+      "references": [
+        "sony",
+        "sony",
+        "pc",
+        "acer",
+        "sony",
+        "sony",
+        "sony",
+        "sony",
+        "windows",
+        "sony"
+      ],
+      "prediction": "apple",
+      "matches": 0
+    },
+    "549797001": {
+      "references": [
+        "apple",
+        "mac",
+        "apple",
+        "apple",
+        "apple",
+        "apple",
+        "apple",
+        "mac",
+        "apple",
+        "mac"
+      ],
+      "prediction": "apple",
+      "matches": 7
+    },
+    "15968017": {
+      "references": [
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black"
+      ],
+      "prediction": "white",
+      "matches": 0
+    },
+    "170955001": {
+      "references": [
+        "white",
+        "white",
+        "white",
+        "white",
+        "black",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white"
+      ],
+      "prediction": "white",
+      "matches": 9
+    },
+    "84258000": {
+      "references": [
+        "pen",
+        "earring",
+        "earring",
+        "earring",
+        "earring",
+        "diamond stud",
+        "earring",
+        "earring",
+        "earring",
+        "earring"
+      ],
+      "prediction": "nothing",
+      "matches": 0
+    },
+    "578878008": {
+      "references": [
+        "nothing",
+        "nothing",
+        "hair",
+        "nothing",
+        "nothing",
+        "nothing",
+        "wax",
+        "nothing",
+        "nothing",
+        "nothing"
+      ],
+      "prediction": "nothing",
+      "matches": 8
+    },
+    "26201018": {
+      "references": [
+        "sitting",
+        "sitting",
+        "people",
+        "eating",
+        "eating",
+        "stores",
+        "cafe",
+        "sitting",
+        "sitting",
+        "eating"
+      ],
+      "prediction": "eating",
+      "matches": 3
+    },
+    "253964002": {
+      "references": [
+        "to sit and eat",
+        "to eat outside",
+        "eating",
+        "eating",
+        "patio",
+        "patrons",
+        "eating",
+        "eating",
+        "dining",
+        "dining"
+      ],
+      "prediction": "eating",
+      "matches": 4
+    },
+    "192247001": {
+      "references": [
+        "spring",
+        "summer",
+        "summer",
+        "spring",
+        "2008",
+        "fall",
+        "spring",
+        "fall",
+        "summer",
+        "fall"
+      ],
+      "prediction": "winter",
+      "matches": 0
+    },
+    "500663002": {
+      "references": [
+        "spring",
+        "summer",
+        "fall",
+        "afternoon",
+        "spring",
+        "fall",
+        "autumn",
+        "fall",
+        "winter",
+        "fall"
+      ],
+      "prediction": "winter",
+      "matches": 1
+    },
+    "239171002": {
+      "references": [
+        "british airways",
+        "british airways",
+        "british airways",
+        "british airways",
+        "nothing",
+        "british airways",
+        "british airways",
+        "cathay pacific and british airways",
+        "british airways",
+        "british airways"
+      ],
+      "prediction": "nothing",
+      "matches": 1
+    },
+    "244487000": {
+      "references": [
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "ana",
+        "jal",
+        "ana",
+        "ana"
+      ],
+      "prediction": "nothing",
+      "matches": 0
+    },
+    "153834000": {
+      "references": [
+        "trimmed",
+        "good",
+        "good",
+        "good",
+        "uncut",
+        "fresh",
+        "green",
+        "green",
+        "healthy",
+        "lush"
+      ],
+      "prediction": "dry",
+      "matches": 0
+    },
+    "451356001": {
+      "references": [
+        "spotty",
+        "dry",
+        "dry",
+        "healthy",
+        "dry",
+        "dying",
+        "scrungy",
+        "patchy",
+        "dead",
+        "dry"
+      ],
+      "prediction": "dry",
+      "matches": 4
+    },
+    "3947011": {
+      "references": [
+        "on field",
+        "shining on grass",
+        "sky",
+        "sky",
+        "to right",
+        "sky",
+        "shining onto ground",
+        "sky",
+        "yes",
+        "sky"
+      ],
+      "prediction": "outside",
+      "matches": 0
+    },
+    "389699033": {
+      "references": [
+        "behind clouds",
+        "behind photographer",
+        "behind clouds",
+        "nowhere",
+        "top left",
+        "behind clouds",
+        "behind clouds",
+        "behind clouds",
+        "sky",
+        "outside"
+      ],
+      "prediction": "outside",
+      "matches": 1
+    },
+    "410456003": {
+      "references": [
+        "black",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white",
+        "white"
+      ],
+      "prediction": "white",
+      "matches": 9
+    },
+    "521259000": {
+      "references": [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow",
+        "orange",
+        "yellow",
+        "yellow",
+        "yellow"
+      ],
+      "prediction": "white",
+      "matches": 0
+    }
+  }
+}

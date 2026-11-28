@@ -1,0 +1,55 @@
+{
+  "gpu": "Tesla T4",
+  "gpu_total_bytes": 15637086208,
+  "cuda": "13.0",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "transformers": "4.57.1",
+    "numpy": "2.4.6",
+    "Pillow": "11.3.0",
+    "huggingface_hub": "0.36.2",
+    "matplotlib": "3.10.0"
+  },
+  "precision": "float32",
+  "batch_size": 1,
+  "seed": 42,
+  "tf32": false,
+  "deterministic_algorithms": true,
+  "model_parameters": 117588537,
+  "n_answer_classes": 3129,
+  "pixel_mask_equality_checks": 122,
+  "timing_forward_transfer_sum_seconds": {
+    "original": 3.0143445399997972,
+    "gray": 2.592372533000116
+  },
+  "timing_scope": "Sum of synchronized per-question input transfer, forward and logits copy; excludes preprocessing, image reads, warmup, model load/download and evaluation; original->gray order, single run.",
+  "max_gpu_allocated_bytes": 529857536,
+  "preprocessor": {
+    "_processor_class": "ViltProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 384
+    },
+    "size_divisor": 32,
+    "resample": 3,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_pad": true,
+    "image_processor_type": "ViltImageProcessor"
+  },
+  "checkpoint_max_image_length": -1
+}

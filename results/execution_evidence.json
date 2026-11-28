@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "execution": "Google Colab CLI 0.8.0; allocated Tesla T4; fresh Python subprocess; original and gray inputs; downloaded result ZIP; stopped runtime; no active server sessions after stop.",
+  "inference_source_sha256": "ba2f18ebb6173382ae75c302cf5242378e1a8884e8b06604f69a8ed5562094fa",
+  "uploaded_input_archive_sha256": "130271f65aeec5ea0a70dadacb5659d3c966f6813b03d7c387f229323b112c78",
+  "downloaded_result_archive_sha256": "eda83943e183b59d4b7f719e1c9daa3d388f1665c43d064223edac0733688862",
+  "n_questions_executed": 122,
+  "n_main_questions": 120,
+  "n_conditions": 2,
+  "gradient_updates": 0
+}

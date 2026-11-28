@@ -1,0 +1,66 @@
+{
+  "conditions": {
+    "original": {
+      "n_questions": 120,
+      "n_pairs": 60,
+      "vqa_score_percent": 82.58333333333333,
+      "per_answer_type": {
+        "yes/no": {
+          "n_questions": 40,
+          "vqa_score_percent": 96.0
+        },
+        "number": {
+          "n_questions": 40,
+          "vqa_score_percent": 66.75
+        },
+        "other": {
+          "n_questions": 40,
+          "vqa_score_percent": 85.0
+        }
+      },
+      "pair_answer_change_count": 49,
+      "pair_answer_change_percent": 81.66666666666667,
+      "both_full_score_pair_count": 33,
+      "both_full_score_pair_percent": 55.0
+    },
+    "gray": {
+      "n_questions": 120,
+      "n_pairs": 60,
+      "vqa_score_percent": 49.25,
+      "per_answer_type": {
+        "yes/no": {
+          "n_questions": 40,
+          "vqa_score_percent": 73.5
+        },
+        "number": {
+          "n_questions": 40,
+          "vqa_score_percent": 36.0
+        },
+        "other": {
+          "n_questions": 40,
+          "vqa_score_percent": 38.25
+        }
+      },
+      "pair_answer_change_count": 0,
+      "pair_answer_change_percent": 0.0,
+      "both_full_score_pair_count": 4,
+      "both_full_score_pair_percent": 6.666666666666667
+    }
+  },
+  "paired_original_gray": {
+    "answer_changed_count": 70,
+    "original_higher_score": 52,
+    "gray_higher_score": 5,
+    "equal_score": 63
+  },
+  "evaluation": {
+    "reference_answers_per_question": 10,
+    "method": "Official VQA leave-one-annotator-out mean of min(match_count_among_other_9/3,1); original evaluator conditional punctuation/digit/article normalization preserved.",
+    "unit": "percent; question-level average, with exactly 40 questions per answer type",
+    "n_main_questions": 120,
+    "n_pairs": 60,
+    "n_unique_images": 120,
+    "extra_probe_questions_excluded": 2,
+    "limits": "Checkpoint diagnostic, not verified held-out evaluation. ViLT authors train on most validation images. Gray images preserve geometry and may be out of distribution; not a separately trained language-only model."
+  }
+}

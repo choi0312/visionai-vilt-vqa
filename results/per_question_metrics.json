@@ -1,0 +1,3494 @@
+{
+  "original": {
+    "questions": [
+      {
+        "question_id": 9800017,
+        "image_id": 9800,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 196853008,
+        "image_id": 196853,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 279388001,
+        "image_id": 279388,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 491481012,
+        "image_id": 491481,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 549242001,
+        "image_id": 549242,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 579822001,
+        "image_id": 579822,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 301376010,
+        "image_id": 301376,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 572604003,
+        "image_id": 572604,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 386204012,
+        "image_id": 386204,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 547421000,
+        "image_id": 547421,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 323370001,
+        "image_id": 323370,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 530259001,
+        "image_id": 530259,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 103496001,
+        "image_id": 103496,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 217397008,
+        "image_id": 217397,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 96110000,
+        "image_id": 96110,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 518889015,
+        "image_id": 518889,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 118906000,
+        "image_id": 118906,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 493563003,
+        "image_id": 493563,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 341424001,
+        "image_id": 341424,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 392915002,
+        "image_id": 392915,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 231991004,
+        "image_id": 231991,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 341469020,
+        "image_id": 341469,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 377361003,
+        "image_id": 377361,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 502752001,
+        "image_id": 502752,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 239395001,
+        "image_id": 239395,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 360735010,
+        "image_id": 360735,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 249969000,
+        "image_id": 249969,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 547493001,
+        "image_id": 547493,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 494808002,
+        "image_id": 494808,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 533721001,
+        "image_id": 533721,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 56983018,
+        "image_id": 56983,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 503569000,
+        "image_id": 503569,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 195098003,
+        "image_id": 195098,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 557562004,
+        "image_id": 557562,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 12887002,
+        "image_id": 12887,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 540642001,
+        "image_id": 540642,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 277025000,
+        "image_id": 277025,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 545289008,
+        "image_id": 545289,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 10766002,
+        "image_id": 10766,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 413552014,
+        "image_id": 413552,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 183379001,
+        "image_id": 183379,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 184789005,
+        "image_id": 184789,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 413446000,
+        "image_id": 413446,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 425074007,
+        "image_id": 425074,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 313130002,
+        "image_id": 313130,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 527603009,
+        "image_id": 527603,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 45195002,
+        "image_id": 45195,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 527578001,
+        "image_id": 527578,
+        "answer_type": "number",
+        "answer": "4",
+        "normalized_answer": "4",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 571059003,
+        "image_id": 571059,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 577880020,
+        "image_id": 577880,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 474028007,
+        "image_id": 474028,
+        "answer_type": "number",
+        "answer": "15",
+        "normalized_answer": "15",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 479866000,
+        "image_id": 479866,
+        "answer_type": "number",
+        "answer": "5",
+        "normalized_answer": "5",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 164389000,
+        "image_id": 164389,
+        "answer_type": "number",
+        "answer": "20",
+        "normalized_answer": "20",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 251250006,
+        "image_id": 251250,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 187722001,
+        "image_id": 187722,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 391620011,
+        "image_id": 391620,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 111448000,
+        "image_id": 111448,
+        "answer_type": "number",
+        "answer": "3",
+        "normalized_answer": "3",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 331959001,
+        "image_id": 331959,
+        "answer_type": "number",
+        "answer": "7",
+        "normalized_answer": "7",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 344488003,
+        "image_id": 344488,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 436273000,
+        "image_id": 436273,
+        "answer_type": "number",
+        "answer": "4",
+        "normalized_answer": "4",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 181643001,
+        "image_id": 181643,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 518030001,
+        "image_id": 518030,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 239355001,
+        "image_id": 239355,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 355370005,
+        "image_id": 355370,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 283216002,
+        "image_id": 283216,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 444294005,
+        "image_id": 444294,
+        "answer_type": "number",
+        "answer": "11",
+        "normalized_answer": "11",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 279203001,
+        "image_id": 279203,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 375902005,
+        "image_id": 375902,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 139094000,
+        "image_id": 139094,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 514083000,
+        "image_id": 514083,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 107306000,
+        "image_id": 107306,
+        "answer_type": "number",
+        "answer": "4",
+        "normalized_answer": "4",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 535604008,
+        "image_id": 535604,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 199610000,
+        "image_id": 199610,
+        "answer_type": "number",
+        "answer": "8",
+        "normalized_answer": "8",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 512545001,
+        "image_id": 512545,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 69944001,
+        "image_id": 69944,
+        "answer_type": "number",
+        "answer": "3",
+        "normalized_answer": "3",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 444236000,
+        "image_id": 444236,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 122354005,
+        "image_id": 122354,
+        "answer_type": "number",
+        "answer": "3",
+        "normalized_answer": "3",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 326627010,
+        "image_id": 326627,
+        "answer_type": "number",
+        "answer": "4",
+        "normalized_answer": "4",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 127136000,
+        "image_id": 127136,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 147653004,
+        "image_id": 147653,
+        "answer_type": "number",
+        "answer": "3",
+        "normalized_answer": "3",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 173208001,
+        "image_id": 173208,
+        "answer_type": "other",
+        "answer": "spoon",
+        "normalized_answer": "spoon",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 250614000,
+        "image_id": 250614,
+        "answer_type": "other",
+        "answer": "fork and knife",
+        "normalized_answer": "fork and knife",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 329318011,
+        "image_id": 329318,
+        "answer_type": "other",
+        "answer": "skateboarding",
+        "normalized_answer": "skateboarding",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 331844003,
+        "image_id": 331844,
+        "answer_type": "other",
+        "answer": "baseball",
+        "normalized_answer": "baseball",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 401024002,
+        "image_id": 401024,
+        "answer_type": "other",
+        "answer": "cut",
+        "normalized_answer": "cut",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 418275002,
+        "image_id": 418275,
+        "answer_type": "other",
+        "answer": "sleep",
+        "normalized_answer": "sleep",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 165012001,
+        "image_id": 165012,
+        "answer_type": "other",
+        "answer": "jeans",
+        "normalized_answer": "jeans",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 441511011,
+        "image_id": 441511,
+        "answer_type": "other",
+        "answer": "dress",
+        "normalized_answer": "dress",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 286523007,
+        "image_id": 286523,
+        "answer_type": "other",
+        "answer": "talking on phone",
+        "normalized_answer": "talking on phone",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 303667005,
+        "image_id": 303667,
+        "answer_type": "other",
+        "answer": "on phone",
+        "normalized_answer": "on phone",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 456991002,
+        "image_id": 456991,
+        "answer_type": "other",
+        "answer": "sweater",
+        "normalized_answer": "sweater",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 565941027,
+        "image_id": 565941,
+        "answer_type": "other",
+        "answer": "t shirt",
+        "normalized_answer": "t shirt",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 213881001,
+        "image_id": 213881,
+        "answer_type": "other",
+        "answer": "cutting board",
+        "normalized_answer": "cutting board",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 570465015,
+        "image_id": 570465,
+        "answer_type": "other",
+        "answer": "plate",
+        "normalized_answer": "plate",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 177889006,
+        "image_id": 177889,
+        "answer_type": "other",
+        "answer": "smile",
+        "normalized_answer": "smile",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 383533001,
+        "image_id": 383533,
+        "answer_type": "other",
+        "answer": "smile",
+        "normalized_answer": "smile",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 359843018,
+        "image_id": 359843,
+        "answer_type": "other",
+        "answer": "red",
+        "normalized_answer": "red",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 581262002,
+        "image_id": 581262,
+        "answer_type": "other",
+        "answer": "yellow",
+        "normalized_answer": "yellow",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 134856012,
+        "image_id": 134856,
+        "answer_type": "other",
+        "answer": "horse",
+        "normalized_answer": "horse",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 294875002,
+        "image_id": 294875,
+        "answer_type": "other",
+        "answer": "bird",
+        "normalized_answer": "bird",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 412151003,
+        "image_id": 412151,
+        "answer_type": "other",
+        "answer": "bike",
+        "normalized_answer": "bike",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 522232000,
+        "image_id": 522232,
+        "answer_type": "other",
+        "answer": "motorcycle",
+        "normalized_answer": "motorcycle",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 248631006,
+        "image_id": 248631,
+        "answer_type": "other",
+        "answer": "dell",
+        "normalized_answer": "dell",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 549797001,
+        "image_id": 549797,
+        "answer_type": "other",
+        "answer": "apple",
+        "normalized_answer": "apple",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 15968017,
+        "image_id": 15968,
+        "answer_type": "other",
+        "answer": "black",
+        "normalized_answer": "black",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 170955001,
+        "image_id": 170955,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 84258000,
+        "image_id": 84258,
+        "answer_type": "other",
+        "answer": "earring",
+        "normalized_answer": "earring",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 578878008,
+        "image_id": 578878,
+        "answer_type": "other",
+        "answer": "nothing",
+        "normalized_answer": "nothing",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 26201018,
+        "image_id": 26201,
+        "answer_type": "other",
+        "answer": "eating",
+        "normalized_answer": "eating",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 253964002,
+        "image_id": 253964,
+        "answer_type": "other",
+        "answer": "eating",
+        "normalized_answer": "eating",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 192247001,
+        "image_id": 192247,
+        "answer_type": "other",
+        "answer": "spring",
+        "normalized_answer": "spring",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 500663002,
+        "image_id": 500663,
+        "answer_type": "other",
+        "answer": "fall",
+        "normalized_answer": "fall",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 239171002,
+        "image_id": 239171,
+        "answer_type": "other",
+        "answer": "air france",
+        "normalized_answer": "air france",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 244487000,
+        "image_id": 244487,
+        "answer_type": "other",
+        "answer": "ana",
+        "normalized_answer": "ana",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 153834000,
+        "image_id": 153834,
+        "answer_type": "other",
+        "answer": "good",
+        "normalized_answer": "good",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 451356001,
+        "image_id": 451356,
+        "answer_type": "other",
+        "answer": "dry",
+        "normalized_answer": "dry",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 3947011,
+        "image_id": 3947,
+        "answer_type": "other",
+        "answer": "sky",
+        "normalized_answer": "sky",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 389699033,
+        "image_id": 389699,
+        "answer_type": "other",
+        "answer": "behind clouds",
+        "normalized_answer": "behind clouds",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 410456003,
+        "image_id": 410456,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 521259000,
+        "image_id": 521259,
+        "answer_type": "other",
+        "answer": "yellow",
+        "normalized_answer": "yellow",
+        "vqa_score": 1.0,
+        "matches": 9
+      }
+    ],
+    "pairs": [
+      {
+        "pair_id": 0,
+        "answer_type": "yes/no",
+        "question_ids": [
+          9800017,
+          196853008
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 1,
+        "answer_type": "yes/no",
+        "question_ids": [
+          279388001,
+          491481012
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 2,
+        "answer_type": "yes/no",
+        "question_ids": [
+          549242001,
+          579822001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 3,
+        "answer_type": "yes/no",
+        "question_ids": [
+          301376010,
+          572604003
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 4,
+        "answer_type": "yes/no",
+        "question_ids": [
+          386204012,
+          547421000
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 5,
+        "answer_type": "yes/no",
+        "question_ids": [
+          323370001,
+          530259001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 6,
+        "answer_type": "yes/no",
+        "question_ids": [
+          103496001,
+          217397008
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 7,
+        "answer_type": "yes/no",
+        "question_ids": [
+          96110000,
+          518889015
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 8,
+        "answer_type": "yes/no",
+        "question_ids": [
+          118906000,
+          493563003
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 9,
+        "answer_type": "yes/no",
+        "question_ids": [
+          341424001,
+          392915002
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 10,
+        "answer_type": "yes/no",
+        "question_ids": [
+          231991004,
+          341469020
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 11,
+        "answer_type": "yes/no",
+        "question_ids": [
+          377361003,
+          502752001
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 12,
+        "answer_type": "yes/no",
+        "question_ids": [
+          239395001,
+          360735010
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 13,
+        "answer_type": "yes/no",
+        "question_ids": [
+          249969000,
+          547493001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 14,
+        "answer_type": "yes/no",
+        "question_ids": [
+          494808002,
+          533721001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 15,
+        "answer_type": "yes/no",
+        "question_ids": [
+          56983018,
+          503569000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 16,
+        "answer_type": "yes/no",
+        "question_ids": [
+          195098003,
+          557562004
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 17,
+        "answer_type": "yes/no",
+        "question_ids": [
+          12887002,
+          540642001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 18,
+        "answer_type": "yes/no",
+        "question_ids": [
+          277025000,
+          545289008
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 19,
+        "answer_type": "yes/no",
+        "question_ids": [
+          10766002,
+          413552014
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 20,
+        "answer_type": "number",
+        "question_ids": [
+          183379001,
+          184789005
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 21,
+        "answer_type": "number",
+        "question_ids": [
+          413446000,
+          425074007
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 22,
+        "answer_type": "number",
+        "question_ids": [
+          313130002,
+          527603009
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 23,
+        "answer_type": "number",
+        "question_ids": [
+          45195002,
+          527578001
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 24,
+        "answer_type": "number",
+        "question_ids": [
+          571059003,
+          577880020
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 25,
+        "answer_type": "number",
+        "question_ids": [
+          474028007,
+          479866000
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 26,
+        "answer_type": "number",
+        "question_ids": [
+          164389000,
+          251250006
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.3
+      },
+      {
+        "pair_id": 27,
+        "answer_type": "number",
+        "question_ids": [
+          187722001,
+          391620011
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 28,
+        "answer_type": "number",
+        "question_ids": [
+          111448000,
+          331959001
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 29,
+        "answer_type": "number",
+        "question_ids": [
+          344488003,
+          436273000
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 30,
+        "answer_type": "number",
+        "question_ids": [
+          181643001,
+          518030001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 31,
+        "answer_type": "number",
+        "question_ids": [
+          239355001,
+          355370005
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.45
+      },
+      {
+        "pair_id": 32,
+        "answer_type": "number",
+        "question_ids": [
+          283216002,
+          444294005
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 33,
+        "answer_type": "number",
+        "question_ids": [
+          279203001,
+          375902005
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 34,
+        "answer_type": "number",
+        "question_ids": [
+          139094000,
+          514083000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 35,
+        "answer_type": "number",
+        "question_ids": [
+          107306000,
+          535604008
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 36,
+        "answer_type": "number",
+        "question_ids": [
+          199610000,
+          512545001
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 37,
+        "answer_type": "number",
+        "question_ids": [
+          69944001,
+          444236000
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 38,
+        "answer_type": "number",
+        "question_ids": [
+          122354005,
+          326627010
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 39,
+        "answer_type": "number",
+        "question_ids": [
+          127136000,
+          147653004
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 40,
+        "answer_type": "other",
+        "question_ids": [
+          173208001,
+          250614000
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 41,
+        "answer_type": "other",
+        "question_ids": [
+          329318011,
+          331844003
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 42,
+        "answer_type": "other",
+        "question_ids": [
+          401024002,
+          418275002
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 43,
+        "answer_type": "other",
+        "question_ids": [
+          165012001,
+          441511011
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 44,
+        "answer_type": "other",
+        "question_ids": [
+          286523007,
+          303667005
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 45,
+        "answer_type": "other",
+        "question_ids": [
+          456991002,
+          565941027
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 46,
+        "answer_type": "other",
+        "question_ids": [
+          213881001,
+          570465015
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 47,
+        "answer_type": "other",
+        "question_ids": [
+          177889006,
+          383533001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.6
+      },
+      {
+        "pair_id": 48,
+        "answer_type": "other",
+        "question_ids": [
+          359843018,
+          581262002
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 49,
+        "answer_type": "other",
+        "question_ids": [
+          134856012,
+          294875002
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 50,
+        "answer_type": "other",
+        "question_ids": [
+          412151003,
+          522232000
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 51,
+        "answer_type": "other",
+        "question_ids": [
+          248631006,
+          549797001
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 52,
+        "answer_type": "other",
+        "question_ids": [
+          15968017,
+          170955001
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 53,
+        "answer_type": "other",
+        "question_ids": [
+          84258000,
+          578878008
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 54,
+        "answer_type": "other",
+        "question_ids": [
+          26201018,
+          253964002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 55,
+        "answer_type": "other",
+        "question_ids": [
+          192247001,
+          500663002
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 56,
+        "answer_type": "other",
+        "question_ids": [
+          239171002,
+          244487000
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 57,
+        "answer_type": "other",
+        "question_ids": [
+          153834000,
+          451356001
+        ],
+        "answers_differ": true,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 58,
+        "answer_type": "other",
+        "question_ids": [
+          3947011,
+          389699033
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 59,
+        "answer_type": "other",
+        "question_ids": [
+          410456003,
+          521259000
+        ],
+        "answers_differ": true,
+        "both_full_score": true,
+        "mean_score": 1.0
+      }
+    ]
+  },
+  "gray": {
+    "questions": [
+      {
+        "question_id": 9800017,
+        "image_id": 9800,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 196853008,
+        "image_id": 196853,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 279388001,
+        "image_id": 279388,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 491481012,
+        "image_id": 491481,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 549242001,
+        "image_id": 549242,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 579822001,
+        "image_id": 579822,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 301376010,
+        "image_id": 301376,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 572604003,
+        "image_id": 572604,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 386204012,
+        "image_id": 386204,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 547421000,
+        "image_id": 547421,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 323370001,
+        "image_id": 323370,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 530259001,
+        "image_id": 530259,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 103496001,
+        "image_id": 103496,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 217397008,
+        "image_id": 217397,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 96110000,
+        "image_id": 96110,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 518889015,
+        "image_id": 518889,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 118906000,
+        "image_id": 118906,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 493563003,
+        "image_id": 493563,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 341424001,
+        "image_id": 341424,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 392915002,
+        "image_id": 392915,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 231991004,
+        "image_id": 231991,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 341469020,
+        "image_id": 341469,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 377361003,
+        "image_id": 377361,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 502752001,
+        "image_id": 502752,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 239395001,
+        "image_id": 239395,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 360735010,
+        "image_id": 360735,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 249969000,
+        "image_id": 249969,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 547493001,
+        "image_id": 547493,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 494808002,
+        "image_id": 494808,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 533721001,
+        "image_id": 533721,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 56983018,
+        "image_id": 56983,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 503569000,
+        "image_id": 503569,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 195098003,
+        "image_id": 195098,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 557562004,
+        "image_id": 557562,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 12887002,
+        "image_id": 12887,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 540642001,
+        "image_id": 540642,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 277025000,
+        "image_id": 277025,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 545289008,
+        "image_id": 545289,
+        "answer_type": "yes/no",
+        "answer": "no",
+        "normalized_answer": "no",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 10766002,
+        "image_id": 10766,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 413552014,
+        "image_id": 413552,
+        "answer_type": "yes/no",
+        "answer": "yes",
+        "normalized_answer": "yes",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 183379001,
+        "image_id": 183379,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 184789005,
+        "image_id": 184789,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 413446000,
+        "image_id": 413446,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 425074007,
+        "image_id": 425074,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 313130002,
+        "image_id": 313130,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 527603009,
+        "image_id": 527603,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 45195002,
+        "image_id": 45195,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 527578001,
+        "image_id": 527578,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 571059003,
+        "image_id": 571059,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 577880020,
+        "image_id": 577880,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 474028007,
+        "image_id": 474028,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 479866000,
+        "image_id": 479866,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 164389000,
+        "image_id": 164389,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 251250006,
+        "image_id": 251250,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 187722001,
+        "image_id": 187722,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 391620011,
+        "image_id": 391620,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 111448000,
+        "image_id": 111448,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 331959001,
+        "image_id": 331959,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 344488003,
+        "image_id": 344488,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 436273000,
+        "image_id": 436273,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 181643001,
+        "image_id": 181643,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 518030001,
+        "image_id": 518030,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 239355001,
+        "image_id": 239355,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 355370005,
+        "image_id": 355370,
+        "answer_type": "number",
+        "answer": "0",
+        "normalized_answer": "0",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 283216002,
+        "image_id": 283216,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 444294005,
+        "image_id": 444294,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 279203001,
+        "image_id": 279203,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 375902005,
+        "image_id": 375902,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 139094000,
+        "image_id": 139094,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 514083000,
+        "image_id": 514083,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 107306000,
+        "image_id": 107306,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 535604008,
+        "image_id": 535604,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 1.0,
+        "matches": 6
+      },
+      {
+        "question_id": 199610000,
+        "image_id": 199610,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 512545001,
+        "image_id": 512545,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 69944001,
+        "image_id": 69944,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 444236000,
+        "image_id": 444236,
+        "answer_type": "number",
+        "answer": "1",
+        "normalized_answer": "1",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 122354005,
+        "image_id": 122354,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 326627010,
+        "image_id": 326627,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 127136000,
+        "image_id": 127136,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 147653004,
+        "image_id": 147653,
+        "answer_type": "number",
+        "answer": "2",
+        "normalized_answer": "2",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 173208001,
+        "image_id": 173208,
+        "answer_type": "other",
+        "answer": "fork",
+        "normalized_answer": "fork",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 250614000,
+        "image_id": 250614,
+        "answer_type": "other",
+        "answer": "fork",
+        "normalized_answer": "fork",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 329318011,
+        "image_id": 329318,
+        "answer_type": "other",
+        "answer": "baseball",
+        "normalized_answer": "baseball",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 331844003,
+        "image_id": 331844,
+        "answer_type": "other",
+        "answer": "baseball",
+        "normalized_answer": "baseball",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 401024002,
+        "image_id": 401024,
+        "answer_type": "other",
+        "answer": "cut",
+        "normalized_answer": "cut",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 418275002,
+        "image_id": 418275,
+        "answer_type": "other",
+        "answer": "cut",
+        "normalized_answer": "cut",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 165012001,
+        "image_id": 165012,
+        "answer_type": "other",
+        "answer": "dress",
+        "normalized_answer": "dress",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 441511011,
+        "image_id": 441511,
+        "answer_type": "other",
+        "answer": "dress",
+        "normalized_answer": "dress",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 286523007,
+        "image_id": 286523,
+        "answer_type": "other",
+        "answer": "on phone",
+        "normalized_answer": "on phone",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 303667005,
+        "image_id": 303667,
+        "answer_type": "other",
+        "answer": "on phone",
+        "normalized_answer": "on phone",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 456991002,
+        "image_id": 456991,
+        "answer_type": "other",
+        "answer": "t shirt",
+        "normalized_answer": "t shirt",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 565941027,
+        "image_id": 565941,
+        "answer_type": "other",
+        "answer": "t shirt",
+        "normalized_answer": "t shirt",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 213881001,
+        "image_id": 213881,
+        "answer_type": "other",
+        "answer": "plate",
+        "normalized_answer": "plate",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 570465015,
+        "image_id": 570465,
+        "answer_type": "other",
+        "answer": "plate",
+        "normalized_answer": "plate",
+        "vqa_score": 1.0,
+        "matches": 5
+      },
+      {
+        "question_id": 177889006,
+        "image_id": 177889,
+        "answer_type": "other",
+        "answer": "smile",
+        "normalized_answer": "smile",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 383533001,
+        "image_id": 383533,
+        "answer_type": "other",
+        "answer": "smile",
+        "normalized_answer": "smile",
+        "vqa_score": 0.6,
+        "matches": 2
+      },
+      {
+        "question_id": 359843018,
+        "image_id": 359843,
+        "answer_type": "other",
+        "answer": "red",
+        "normalized_answer": "red",
+        "vqa_score": 1.0,
+        "matches": 10
+      },
+      {
+        "question_id": 581262002,
+        "image_id": 581262,
+        "answer_type": "other",
+        "answer": "red",
+        "normalized_answer": "red",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 134856012,
+        "image_id": 134856,
+        "answer_type": "other",
+        "answer": "cow",
+        "normalized_answer": "cow",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 294875002,
+        "image_id": 294875,
+        "answer_type": "other",
+        "answer": "cow",
+        "normalized_answer": "cow",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 412151003,
+        "image_id": 412151,
+        "answer_type": "other",
+        "answer": "laptop",
+        "normalized_answer": "laptop",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 522232000,
+        "image_id": 522232,
+        "answer_type": "other",
+        "answer": "laptop",
+        "normalized_answer": "laptop",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 248631006,
+        "image_id": 248631,
+        "answer_type": "other",
+        "answer": "apple",
+        "normalized_answer": "apple",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 549797001,
+        "image_id": 549797,
+        "answer_type": "other",
+        "answer": "apple",
+        "normalized_answer": "apple",
+        "vqa_score": 1.0,
+        "matches": 7
+      },
+      {
+        "question_id": 15968017,
+        "image_id": 15968,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 170955001,
+        "image_id": 170955,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 84258000,
+        "image_id": 84258,
+        "answer_type": "other",
+        "answer": "nothing",
+        "normalized_answer": "nothing",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 578878008,
+        "image_id": 578878,
+        "answer_type": "other",
+        "answer": "nothing",
+        "normalized_answer": "nothing",
+        "vqa_score": 1.0,
+        "matches": 8
+      },
+      {
+        "question_id": 26201018,
+        "image_id": 26201,
+        "answer_type": "other",
+        "answer": "eating",
+        "normalized_answer": "eating",
+        "vqa_score": 0.9,
+        "matches": 3
+      },
+      {
+        "question_id": 253964002,
+        "image_id": 253964,
+        "answer_type": "other",
+        "answer": "eating",
+        "normalized_answer": "eating",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 192247001,
+        "image_id": 192247,
+        "answer_type": "other",
+        "answer": "winter",
+        "normalized_answer": "winter",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 500663002,
+        "image_id": 500663,
+        "answer_type": "other",
+        "answer": "winter",
+        "normalized_answer": "winter",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 239171002,
+        "image_id": 239171,
+        "answer_type": "other",
+        "answer": "nothing",
+        "normalized_answer": "nothing",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 244487000,
+        "image_id": 244487,
+        "answer_type": "other",
+        "answer": "nothing",
+        "normalized_answer": "nothing",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 153834000,
+        "image_id": 153834,
+        "answer_type": "other",
+        "answer": "dry",
+        "normalized_answer": "dry",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 451356001,
+        "image_id": 451356,
+        "answer_type": "other",
+        "answer": "dry",
+        "normalized_answer": "dry",
+        "vqa_score": 1.0,
+        "matches": 4
+      },
+      {
+        "question_id": 3947011,
+        "image_id": 3947,
+        "answer_type": "other",
+        "answer": "outside",
+        "normalized_answer": "outside",
+        "vqa_score": 0.0,
+        "matches": 0
+      },
+      {
+        "question_id": 389699033,
+        "image_id": 389699,
+        "answer_type": "other",
+        "answer": "outside",
+        "normalized_answer": "outside",
+        "vqa_score": 0.3,
+        "matches": 1
+      },
+      {
+        "question_id": 410456003,
+        "image_id": 410456,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 1.0,
+        "matches": 9
+      },
+      {
+        "question_id": 521259000,
+        "image_id": 521259,
+        "answer_type": "other",
+        "answer": "white",
+        "normalized_answer": "white",
+        "vqa_score": 0.0,
+        "matches": 0
+      }
+    ],
+    "pairs": [
+      {
+        "pair_id": 0,
+        "answer_type": "yes/no",
+        "question_ids": [
+          9800017,
+          196853008
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 1,
+        "answer_type": "yes/no",
+        "question_ids": [
+          279388001,
+          491481012
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 2,
+        "answer_type": "yes/no",
+        "question_ids": [
+          549242001,
+          579822001
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 3,
+        "answer_type": "yes/no",
+        "question_ids": [
+          301376010,
+          572604003
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 4,
+        "answer_type": "yes/no",
+        "question_ids": [
+          386204012,
+          547421000
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 5,
+        "answer_type": "yes/no",
+        "question_ids": [
+          323370001,
+          530259001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 6,
+        "answer_type": "yes/no",
+        "question_ids": [
+          103496001,
+          217397008
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 7,
+        "answer_type": "yes/no",
+        "question_ids": [
+          96110000,
+          518889015
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 8,
+        "answer_type": "yes/no",
+        "question_ids": [
+          118906000,
+          493563003
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 9,
+        "answer_type": "yes/no",
+        "question_ids": [
+          341424001,
+          392915002
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 10,
+        "answer_type": "yes/no",
+        "question_ids": [
+          231991004,
+          341469020
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 11,
+        "answer_type": "yes/no",
+        "question_ids": [
+          377361003,
+          502752001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 12,
+        "answer_type": "yes/no",
+        "question_ids": [
+          239395001,
+          360735010
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 13,
+        "answer_type": "yes/no",
+        "question_ids": [
+          249969000,
+          547493001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 14,
+        "answer_type": "yes/no",
+        "question_ids": [
+          494808002,
+          533721001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.8
+      },
+      {
+        "pair_id": 15,
+        "answer_type": "yes/no",
+        "question_ids": [
+          56983018,
+          503569000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 16,
+        "answer_type": "yes/no",
+        "question_ids": [
+          195098003,
+          557562004
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 17,
+        "answer_type": "yes/no",
+        "question_ids": [
+          12887002,
+          540642001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 18,
+        "answer_type": "yes/no",
+        "question_ids": [
+          277025000,
+          545289008
+        ],
+        "answers_differ": false,
+        "both_full_score": true,
+        "mean_score": 1.0
+      },
+      {
+        "pair_id": 19,
+        "answer_type": "yes/no",
+        "question_ids": [
+          10766002,
+          413552014
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 20,
+        "answer_type": "number",
+        "question_ids": [
+          183379001,
+          184789005
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 21,
+        "answer_type": "number",
+        "question_ids": [
+          413446000,
+          425074007
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 22,
+        "answer_type": "number",
+        "question_ids": [
+          313130002,
+          527603009
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 23,
+        "answer_type": "number",
+        "question_ids": [
+          45195002,
+          527578001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 24,
+        "answer_type": "number",
+        "question_ids": [
+          571059003,
+          577880020
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 25,
+        "answer_type": "number",
+        "question_ids": [
+          474028007,
+          479866000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 26,
+        "answer_type": "number",
+        "question_ids": [
+          164389000,
+          251250006
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 27,
+        "answer_type": "number",
+        "question_ids": [
+          187722001,
+          391620011
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 28,
+        "answer_type": "number",
+        "question_ids": [
+          111448000,
+          331959001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 29,
+        "answer_type": "number",
+        "question_ids": [
+          344488003,
+          436273000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 30,
+        "answer_type": "number",
+        "question_ids": [
+          181643001,
+          518030001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 31,
+        "answer_type": "number",
+        "question_ids": [
+          239355001,
+          355370005
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.45
+      },
+      {
+        "pair_id": 32,
+        "answer_type": "number",
+        "question_ids": [
+          283216002,
+          444294005
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 33,
+        "answer_type": "number",
+        "question_ids": [
+          279203001,
+          375902005
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 34,
+        "answer_type": "number",
+        "question_ids": [
+          139094000,
+          514083000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 35,
+        "answer_type": "number",
+        "question_ids": [
+          107306000,
+          535604008
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.65
+      },
+      {
+        "pair_id": 36,
+        "answer_type": "number",
+        "question_ids": [
+          199610000,
+          512545001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 37,
+        "answer_type": "number",
+        "question_ids": [
+          69944001,
+          444236000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 38,
+        "answer_type": "number",
+        "question_ids": [
+          122354005,
+          326627010
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 39,
+        "answer_type": "number",
+        "question_ids": [
+          127136000,
+          147653004
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 40,
+        "answer_type": "other",
+        "question_ids": [
+          173208001,
+          250614000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 41,
+        "answer_type": "other",
+        "question_ids": [
+          329318011,
+          331844003
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 42,
+        "answer_type": "other",
+        "question_ids": [
+          401024002,
+          418275002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 43,
+        "answer_type": "other",
+        "question_ids": [
+          165012001,
+          441511011
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 44,
+        "answer_type": "other",
+        "question_ids": [
+          286523007,
+          303667005
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 45,
+        "answer_type": "other",
+        "question_ids": [
+          456991002,
+          565941027
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 46,
+        "answer_type": "other",
+        "question_ids": [
+          213881001,
+          570465015
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 47,
+        "answer_type": "other",
+        "question_ids": [
+          177889006,
+          383533001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.6
+      },
+      {
+        "pair_id": 48,
+        "answer_type": "other",
+        "question_ids": [
+          359843018,
+          581262002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 49,
+        "answer_type": "other",
+        "question_ids": [
+          134856012,
+          294875002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 50,
+        "answer_type": "other",
+        "question_ids": [
+          412151003,
+          522232000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.0
+      },
+      {
+        "pair_id": 51,
+        "answer_type": "other",
+        "question_ids": [
+          248631006,
+          549797001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 52,
+        "answer_type": "other",
+        "question_ids": [
+          15968017,
+          170955001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 53,
+        "answer_type": "other",
+        "question_ids": [
+          84258000,
+          578878008
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 54,
+        "answer_type": "other",
+        "question_ids": [
+          26201018,
+          253964002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.95
+      },
+      {
+        "pair_id": 55,
+        "answer_type": "other",
+        "question_ids": [
+          192247001,
+          500663002
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 56,
+        "answer_type": "other",
+        "question_ids": [
+          239171002,
+          244487000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 57,
+        "answer_type": "other",
+        "question_ids": [
+          153834000,
+          451356001
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      },
+      {
+        "pair_id": 58,
+        "answer_type": "other",
+        "question_ids": [
+          3947011,
+          389699033
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.15
+      },
+      {
+        "pair_id": 59,
+        "answer_type": "other",
+        "question_ids": [
+          410456003,
+          521259000
+        ],
+        "answers_differ": false,
+        "both_full_score": false,
+        "mean_score": 0.5
+      }
+    ]
+  }
+}
