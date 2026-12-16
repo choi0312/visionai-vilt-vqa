@@ -1,4 +1,6 @@
-# ViLT VQA 질문과 이미지 조건 실험
+# 13주차 과제물 — ViLT VQA 질문과 이미지 조건 실험
+
+**시각질의응답 실습보고서**　[PDF 보기](reports/week13-vqa.pdf)　·　[Word 다운로드 (.docx)](https://raw.githubusercontent.com/choi0312/visionai-vilt-vqa/main/reports/week13-vqa.docx)
 
 13주차 시각질의응답 실습으로, ViLT에 사진과 영어 질문을 함께 넣어 짧은 답을 예측했다. 같은 질문을 서로 다른 사진에 묻고, 사진을 회색으로 대체하거나 같은 사진의 질문을 바꿔 결과를 비교했다. 추가 학습과 가중치 업데이트는 없다.
 
